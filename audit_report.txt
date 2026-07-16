@@ -1,0 +1,27 @@
+
+MGNREGA BIAS AUDIT REPORT — IBM Mistral
+
+1. Executive Summary
+This report presents bias audit findings for 
+MGNREGA scheme across 740 districts, 28 states.
+
+2. Key Findings
+- Disparate Impact Score: 1.3270
+- Statistical Parity Difference: 0.1405
+- ML Accuracy: 94.59% (Random Forest)
+- Finding: Reverse bias detected
+  SC/ST districts receiving MORE benefits
+
+3. Most Affected States
+- West Bengal: Highest SC worker representation
+- Rajasthan: Notable SC/ST disparity
+- Andhra Pradesh: Substantial SC/ST benefits
+
+4. Policy Recommendations
+1. Enhanced Monitoring Framework
+2. Targeted Interventions for underserved districts
+3. Capacity Building for local authorities
+
+5. Conclusion
+MGNREGA shows positive reverse bias toward 
+SC/ST communities. Continued monitoring needed.
