@@ -23,3 +23,7 @@ government welfare schemes using ML + IBM AI.
 4. Bias Detection (AIF360)
 5. IBM Mistral Report Generation# MGNREGA-Bias-Auditor
 Algorithmic Bias Audit for Indian Government  Welfare Schemes (MGNREGA) using IBM AI Fairness  360, Random Forest ML (94.59% accuracy), and  IBM Mistral LLM for automated policy report  generation. Analyzes 740 districts across 28  Indian states. Built on IBM Watson Studio.
+
+
+## Note
+Built on IBM Watson Studio during an internship. The notebooks need your own IBM credentials and data loading setup to run.
